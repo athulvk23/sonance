@@ -1,0 +1,15 @@
+{
+  "name": "sonance",
+  "version": "2.0.0",
+  "description": "A music player for your own files, in the browser",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test tests/core.test.js",
+    "test:browser": "node tests/browser.test.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.58.2"
+  }
+}
