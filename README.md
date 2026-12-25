@@ -28,7 +28,9 @@ It starts with six short original tunes that the app makes itself, so you can pr
 
 ## How it was made
 
-My first version was modelled on popular streaming apps. I tested [REA](https://github.com/morluto/rea), an open-source reverse engineering toolkit by morluto, on it. The findings are in [docs/REA-TEST.md](docs/REA-TEST.md). Then I rebuilt it as an independent player with its own name, look, sounds and artwork.
+My first version was modelled on popular streaming apps. I then rebuilt it as an independent player with its own name, look, sounds and artwork.
+
+I also tested [REA](https://github.com/morluto/rea), an open-source reverse engineering toolkit by morluto, on both versions. The findings are in [docs/REA-TEST.md](docs/REA-TEST.md).
 
 Sonance is not connected to any streaming service.
 

@@ -13,7 +13,7 @@ rea analyze-javascript-application ./sonance --format json
 | Calls to other websites | 1 (a YouTube search page) | 1 (YouTube's official link details) |
 | Browser storage | localStorage | localStorage and IndexedDB |
 
-## What I changed because of it
+## What the comparison shows
 
 - The first version needed a server for everything, including songs and playlists. This version needs none, so it can be hosted anywhere.
 - The first version's server read YouTube's search page. This version only looks up links that you paste, through YouTube's official endpoint.
